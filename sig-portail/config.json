@@ -1,18 +1,9 @@
 {
-  "portalUrl": "",
-  "webMapItemId": "",
-  "groupsOwner": "",
-  "backgroundItemId": "",
+  "connexionsLayerUrl": "",
+  "connexionsDateField": "",
+  "connexionsCountField": "",
   "inactiveMonths": "",
-  "itemsSearchQuery": "",
-  "itemsScanTypes": "",
-  "itemsScanConcurrency": "",
-  "itemsPageSize": "",
-  "connexionsLogCodes": "",
-  "connexionsLogMessageRegex": "",
-  "connexionsLogLevel": "",
-  "connexionsDays": "",
-  "connexionsLogMaxPages": "",
+  "portalUrl": "",
   "brickMinWidth": "",
   "sidebarWidth": ""
 }
