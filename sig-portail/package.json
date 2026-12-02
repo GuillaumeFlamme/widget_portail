@@ -1,0 +1,4 @@
+{
+  "private": true,
+  "devDependencies": { "terser": "^5.31.0" }
+}
