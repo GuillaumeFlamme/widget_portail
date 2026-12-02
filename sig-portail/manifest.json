@@ -1,0 +1,21 @@
+{
+  "name": "sig-portail",
+  "label": "SIG Portail",
+  "type": "widget",
+  "version": "1.0.0",
+  "exbVersion": "1.14.0",
+  "author": "SIG Agglomération Montargoise",
+  "description": "Gestion du portail ArcGIS Enterprise : utilisateurs, groupes, items, connexions et rapport de synthèse.",
+  "copyright": "",
+  "license": "http://www.apache.org/licenses/LICENSE-2.0",
+  "dependency": [
+    "jimu-arcgis"
+  ],
+  "properties": {
+    "hasConfig": true
+  },
+  "translatedLocales": [
+    "fr",
+    "en"
+  ]
+}

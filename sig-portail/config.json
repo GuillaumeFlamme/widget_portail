@@ -1,0 +1,18 @@
+{
+  "portalUrl": "",
+  "webMapItemId": "",
+  "groupsOwner": "",
+  "backgroundItemId": "",
+  "inactiveMonths": "",
+  "itemsSearchQuery": "",
+  "itemsScanTypes": "",
+  "itemsScanConcurrency": "",
+  "itemsPageSize": "",
+  "connexionsLogCodes": "",
+  "connexionsLogMessageRegex": "",
+  "connexionsLogLevel": "",
+  "connexionsDays": "",
+  "connexionsLogMaxPages": "",
+  "brickMinWidth": "",
+  "sidebarWidth": ""
+}
