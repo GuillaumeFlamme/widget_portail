@@ -5,5 +5,10 @@
   "inactiveMonths": "",
   "portalUrl": "",
   "brickMinWidth": "",
-  "sidebarWidth": ""
+  "sidebarWidth": "",
+  "portalButtonLabel": "Retour SIG Projets",
+  "portalButtonSub": "",
+  "portalButtonStyle": "plein",
+  "portalButtonColor": "",
+  "portalButtonTextColor": ""
 }
